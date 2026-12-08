@@ -115,7 +115,7 @@ DATABASE_URL=sqlite:///./finance.db
 
 A aplicação usa `finance.db` como banco padrão quando `DATABASE_URL` não está definida.
 
-**Atenção ao banco de dados:** a URL é relativa ao diretório de execução do backend. Antes de executar migrações, confirme qual arquivo de banco será utilizado. Não substitua nem aponte para um banco existente sem verificar seu conteúdo e possuir backup.
+**Atenção ao banco de dados:** o caminho relativo do banco é resolvido a partir do diretório de execução do backend. Antes de executar migrações, confirme qual arquivo de banco será utilizado. Não substitua nem execute migrações em um banco existente sem verificar seu conteúdo e possuir um backup.
 
 Para inicializar o esquema de um banco novo, execute a migração:
 
