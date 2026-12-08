@@ -214,5 +214,3 @@ A configuração CORS atual permite `http://localhost:5173`. Uma implantação e
 Este projeto é uma aplicação de portfólio e demonstra práticas de desenvolvimento full stack, organização em camadas, persistência relacional, autenticação, controle de acesso e testes automatizados.
 
 A execução local documentada aqui não representa, por si só, uma configuração completa de produção.
-
-\ No newline at end of file
